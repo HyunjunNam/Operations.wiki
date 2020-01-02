@@ -1,4 +1,4 @@
-<<toc>> 
+<<toc / 2>>
 = INFO =
 == Access ==
 === NGS3 ===
