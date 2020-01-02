@@ -1,6 +1,6 @@
 <toc / 2>
 = INFO =
-== Access ==
+== Access
 === NGS3 ===
 {{{
 Ngs3: sequencer@172.27.200.163
