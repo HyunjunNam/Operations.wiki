@@ -1,4 +1,4 @@
-[[TableOfContents]]
+<<toc>> 
 = INFO =
 == Access ==
 === NGS3 ===
