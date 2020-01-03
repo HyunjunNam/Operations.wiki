@@ -6,7 +6,7 @@
 Ngs3: sequencer@172.27.200.163
 Single node cluster
 Host Name: sequencer@172.27.200.163
-Pass: dN@R0ck$
+
 }}}
 === NGSH
 {{{
